@@ -4,8 +4,8 @@
   <p><strong>AI 时代的个人项目管理软件</strong></p>
   <p>管理多个项目，拆解复杂工作，让资料、AI 会话和成果跟着任务走。</p>
   <p>
-    <a href="https://bingxu.online/"><strong>并序官网</strong></a>　·　
-    <a href="https://bingxu.online/#demo">在线体验</a>　·　
+    <a href="https://bingxu.online/?utm_source=github"><strong>并序官网</strong></a>　·　
+    <a href="https://bingxu.online/?utm_source=github#demo">在线体验</a>　·　
     <a href="https://github.com/zqsoren/bingxu/releases/latest">下载最新版</a>　·　
     <a href="https://github.com/zqsoren/bingxu/issues">反馈问题</a>
   </p>
@@ -18,7 +18,7 @@
 | macOS | Apple 芯片（M 系列），macOS 13 或更高版本 | [下载 Mac 版 · DMG](https://github.com/zqsoren/bingxu/releases/download/v1.34.4/Bingxu-1.34.4-arm64.dmg) |
 | Windows 预览版 | Intel 或 AMD 的 64 位电脑（x64） | [下载 Windows 版 · EXE](https://github.com/zqsoren/bingxu/releases/download/v1.34.4/Bingxu-1.34.4-Windows-x64-Setup.exe) |
 
-当前版本 **1.34.4**。Mac 安装包采用本地临时签名，尚未通过 Apple 公证。Windows 预览版未签名，尚未在 Windows 真机上验证安装和运行。安装前请查看[安装说明](https://bingxu.online/#install)及[文件校验值](https://github.com/zqsoren/bingxu/releases/tag/v1.34.4)。
+当前版本 **1.34.4**。Mac 安装包采用本地临时签名，尚未通过 Apple 公证。Windows 预览版未签名，尚未在 Windows 真机上验证安装和运行。安装前请查看[安装说明](https://bingxu.online/?utm_source=github#install)及[文件校验值](https://github.com/zqsoren/bingxu/releases/tag/v1.34.4)。
 
 ![并序项目看板，按待办、进行中、已完成查看论文任务](images/board.png)
 
