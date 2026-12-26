@@ -15,10 +15,12 @@
 
 | 平台 | 系统要求 | 安装包 |
 | --- | --- | --- |
-| macOS | Apple 芯片（M 系列），macOS 13 或更高版本 | [下载 Mac 版 · DMG](https://github.com/zqsoren/bingxu/releases/download/v1.35.6/Bingxu-1.35.6-arm64.dmg) |
-| Windows 预览版 | Intel 或 AMD 的 64 位电脑（x64） | [下载 Windows 版 · EXE](https://github.com/zqsoren/bingxu/releases/download/v1.35.6/Bingxu-1.35.6-Windows-x64-Setup.exe) |
+| macOS | Apple 芯片（M 系列），macOS 13 或更高版本 | [下载 Mac 版 · DMG](https://github.com/zqsoren/bingxu/releases/download/v1.36.0/Bingxu-1.36.0-arm64.dmg) |
+| Windows 预览版 | Intel 或 AMD 的 64 位电脑（x64） | [下载 Windows 版 · EXE](https://github.com/zqsoren/bingxu/releases/download/v1.36.0/Bingxu-1.36.0-Windows-x64-Setup.exe) |
 
-当前版本 **1.35.6**。Mac 安装包采用本地临时签名，尚未通过 Apple 公证。Windows 预览版未签名，尚未在 Windows 真机上验证安装和运行。安装前请查看[安装说明](https://bingxu.online/?utm_source=github#install)及[文件校验值](https://github.com/zqsoren/bingxu/releases/tag/v1.35.6)。
+当前版本 **1.36.0**。Mac 安装包采用本地临时签名，尚未通过 Apple 公证。Windows 预览版未签名，尚未在 Windows 真机上验证安装和运行。安装前请查看[安装说明](https://bingxu.online/?utm_source=github#install)及[文件校验值](https://github.com/zqsoren/bingxu/releases/tag/v1.36.0)。
+
+从 1.36.0 起，并序会自动检查新版本。Windows 下载后由用户确认重启安装，Mac 下载后手动安装；也可以在「设置 → 软件更新」中检查。旧版本用户需先手动升级一次。
 
 ![并序项目看板，按待办、进行中、已完成查看论文任务](images/board.png)
 
