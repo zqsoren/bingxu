@@ -15,12 +15,12 @@
 
 | 平台 | 系统要求 | 安装包 |
 | --- | --- | --- |
-| macOS | Apple 芯片（M 系列），macOS 13 或更高版本 | [下载 Mac 版 · DMG](https://github.com/zqsoren/bingxu/releases/download/v1.36.0/Bingxu-1.36.0-arm64.dmg) |
-| Windows 预览版 | Intel 或 AMD 的 64 位电脑（x64） | [下载 Windows 版 · EXE](https://github.com/zqsoren/bingxu/releases/download/v1.36.0/Bingxu-1.36.0-Windows-x64-Setup.exe) |
+| macOS | Apple 芯片（M 系列），macOS 13 或更高版本 | [下载 Mac 版 · DMG](https://github.com/zqsoren/bingxu/releases/download/v1.40.4/Bingxu-1.40.4-arm64.dmg) |
+| Windows 预览版 | Intel 或 AMD 的 64 位电脑（x64） | [下载 Windows 版 · EXE](https://github.com/zqsoren/bingxu/releases/download/v1.40.4/Bingxu-1.40.4-Windows-x64-Setup.exe) |
 
-当前版本 **1.36.0**。Mac 安装包采用本地临时签名，尚未通过 Apple 公证。Windows 预览版未签名，尚未在 Windows 真机上验证安装和运行。安装前请查看[安装说明](https://bingxu.online/?utm_source=github#install)及[文件校验值](https://github.com/zqsoren/bingxu/releases/tag/v1.36.0)。
+当前版本 **1.40.4**。Mac 安装包采用本地临时签名，尚未通过 Apple 公证。Windows 预览版未签名，尚未在 Windows 真机上验证安装和运行。安装前请查看[安装说明](https://bingxu.online/?utm_source=github#install)及[文件校验值](https://github.com/zqsoren/bingxu/releases/tag/v1.40.4)。
 
-从 1.36.0 起，并序会自动检查新版本。Windows 下载后由用户确认重启安装，Mac 下载后手动安装；也可以在「设置 → 软件更新」中检查。旧版本用户需先手动升级一次。
+从 1.36.0 起，并序会自动检查新版本。Windows 下载后由用户确认重启安装，Mac 下载后手动安装；也可以在「设置 → 软件更新」中检查。1.35.6 及更早版本需先手动升级一次。
 
 ![并序项目看板，按待办、进行中、已完成查看论文任务](images/board.png)
 
@@ -30,11 +30,13 @@
 
 | 功能 | 你可以做什么 |
 | --- | --- |
-| 今天要做 | 汇总各项目进行中的任务，也能手动加入今天想处理的事。 |
+| 项目总览 | 查看每个项目的子任务状态、进行中的数量和最近完成的工作。 |
+| 今天要做 | 汇总各项目进行中的子任务，勾选或拖动即可完成，原项目同步更新。 |
+| 每日重置 | 可在「管理状态」指定默认待办。每天凌晨 2 点，进行中的主任务和子任务分别回到默认待办。 |
 | 任务拆解 | 用任务树整理分组、任务和子任务，在工作说明里写下思路、要求和参考资料。 |
 | 进度管理 | 切换项目看板、任务树和任务进展，按自己的流程设置状态、颜色和图标。 |
 | AI 协作 | 生成任务简报。Mac 版可关联不同客户端的会话，子任务可跟随父任务，也可以独立关联。 |
-| 成果与资料 | 保存选定的结论、表格、链接和附件，从项目资料库查找其他任务的文件。 |
+| 成果与资料 | 从项目资料库按任务查找文件，把参考文件、网址和文字分组保存，添加备注后再搜索。 |
 
 Mac 版可连接 Codex、TRAE CN、千问和 WorkBuddy。具体能力取决于客户端版本和授权，部分操作需要 macOS 辅助功能权限。Windows 预览版可复制简报，暂不支持自动关联和跳转 AI 会话。
 
